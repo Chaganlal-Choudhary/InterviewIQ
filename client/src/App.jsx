@@ -11,7 +11,7 @@ import InterviewHistory from './pages/InterviewHistory'
 import Pricing from './pages/Pricing'
 import InterviewReport from './pages/InterviewReport'
 
-export const ServerUrl  = "https://interviewiq-server-ztrz.onrender.com"
+ export const ServerUrl = "https://interviewiq-backend-ncu5.onrender.com"
 
 function App() {
 
