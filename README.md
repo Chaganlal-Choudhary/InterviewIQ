@@ -254,6 +254,6 @@ graph TD
 
 <div align="center">
 
-**— Chaganlal Choudhary **
+**Chaganlal Choudhary **
 
 </div>
