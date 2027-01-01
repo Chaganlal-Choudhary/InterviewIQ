@@ -5,7 +5,7 @@ InterviewIQ is a state-of-the-art, AI-powered mock interview preparation platfor
 ---
 ## 🌐 Live Demo
 
-🔗 **Live Website:**  https://interviewiq-client-tbtt.onrender.com/
+🔗 **Live Website:**  https://interviewiq-client-v5ik.onrender.com/
 
 ---
 
